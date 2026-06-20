@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "SONY PLAYSTATION 3 · PS3",
+  "universe": "PS3 · SONY PLAYSTATION 3 · PS3 (exereunesis · the teardown)",
+  "emergence": "",
+  "moniker": "⟦SONY PLAYSTATION 3 · PS3:PS3:ac2c78⟧",
+  "carbon": "the-ps3.carbon.tiff (TIFF)",
+  "silicon": "the-ps3.silicon.png (PNG)",
+  "seal_sha256": "241f9c36631dba546dfbf3b65968900cc89087b00c65393f1fb1cf4915c10d1a",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

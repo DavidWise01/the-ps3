@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The GDDR3",
+  "universe": "PS3 · The GDDR3 (exereunesis)",
+  "emergence": "natural",
+  "moniker": "⟦The GDDR3:PS3:97eab3⟧",
+  "carbon": "the-ps3-gddr3.carbon.tiff (TIFF)",
+  "silicon": "the-ps3-gddr3.silicon.png (PNG)",
+  "seal_sha256": "35b9016543d816be10283bee9b8d1c43b61250004c62b6eff73eda3ed01599bf",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

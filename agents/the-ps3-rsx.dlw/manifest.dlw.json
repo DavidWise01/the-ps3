@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The RSX",
+  "universe": "PS3 · The RSX (exereunesis)",
+  "emergence": "electrical",
+  "moniker": "⟦The RSX:PS3:85bd3b⟧",
+  "carbon": "the-ps3-rsx.carbon.tiff (TIFF)",
+  "silicon": "the-ps3-rsx.silicon.png (PNG)",
+  "seal_sha256": "5a02a8078fa881dadc738232bb564e6f955a9074ed122ff6b7bc40904d7a5fee",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

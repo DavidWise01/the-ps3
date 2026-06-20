@@ -1,0 +1,14 @@
+⦿ .spun — the five-fold spin of The RSX
+node PS3 · PS3 · ⟦The RSX:PS3:85bd3b⟧
+
+WHO   — The RSX — NVIDIA graphics · electrical
+WHAT  — NVIDIA graphics · electrical
+WHERE — PS3 · SONY PLAYSTATION 3 · PS3 (exereunesis · the teardown)  Framework inputs: chip; bus; spec  Conductor / external anchor: ROOT0 (catalogued into UD0)
+WHY   — An NVIDIA-designed 'Reality Synthesizer' GPU handling rendering — capable, but paired with split memory that complicated development.
+HOW   — Rendered from the public technical record.
+
+awareness — what the node knows of itself:
+  NVIDIA graphics · electrical
+
+spoken token : maes-zern-grar   ·   hex : 85bd3b
+ROOT0-ATTRIBUTION-v1.0 · David Lee Wise (ROOT0) / TriPod LLC · CC-BY-ND-4.0

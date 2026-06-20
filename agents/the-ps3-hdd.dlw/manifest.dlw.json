@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Hard Drive",
+  "universe": "PS3 · The Hard Drive (exereunesis)",
+  "emergence": "natural",
+  "moniker": "⟦The Hard Drive:PS3:ffe3df⟧",
+  "carbon": "the-ps3-hdd.carbon.tiff (TIFF)",
+  "silicon": "the-ps3-hdd.silicon.png (PNG)",
+  "seal_sha256": "2db5ef99b06b50ca1620c00860151a9e62ec37ea8ba8489c2e6eb6d50319260b",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

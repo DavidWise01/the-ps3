@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Cell BE",
+  "universe": "PS3 · The Cell BE (exereunesis)",
+  "emergence": "electrical",
+  "moniker": "⟦The Cell BE:PS3:912052⟧",
+  "carbon": "the-ps3-cell.carbon.tiff (TIFF)",
+  "silicon": "the-ps3-cell.silicon.png (PNG)",
+  "seal_sha256": "c997ec342f63cc7fc788477fabae266622d8e293bea9ceddc18318f7c78d61c5",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

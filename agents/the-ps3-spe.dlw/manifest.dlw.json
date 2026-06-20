@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The SPEs",
+  "universe": "PS3 · The SPEs (exereunesis)",
+  "emergence": "electrical",
+  "moniker": "⟦The SPEs:PS3:e4de31⟧",
+  "carbon": "the-ps3-spe.carbon.tiff (TIFF)",
+  "silicon": "the-ps3-spe.silicon.png (PNG)",
+  "seal_sha256": "b9df1db7d37e47b19c9083d66bf7e7b867c68eb2b0791b164c6b5493eb73d3a8",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

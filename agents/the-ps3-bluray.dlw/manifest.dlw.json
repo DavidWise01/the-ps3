@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Blu-ray Drive",
+  "universe": "PS3 · The Blu-ray Drive (exereunesis)",
+  "emergence": "spiritual",
+  "moniker": "⟦The Blu-ray Drive:PS3:9822a8⟧",
+  "carbon": "the-ps3-bluray.carbon.tiff (TIFF)",
+  "silicon": "the-ps3-bluray.silicon.png (PNG)",
+  "seal_sha256": "07743eab5ab3d2202884d31f66338d8a7d8ba08237d3eb8bb9885d4ee75aed56",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

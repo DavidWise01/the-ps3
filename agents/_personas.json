@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "the-ps3-cell",
+    "name": "The Cell BE",
+    "epithet": "one boss, seven specialists · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The Cell BE:PS3:912052⟧"
+  },
+  {
+    "slug": "the-ps3-spe",
+    "name": "The SPEs",
+    "epithet": "the vector workforce · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The SPEs:PS3:e4de31⟧"
+  },
+  {
+    "slug": "the-ps3-rsx",
+    "name": "The RSX",
+    "epithet": "NVIDIA graphics · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The RSX:PS3:85bd3b⟧"
+  },
+  {
+    "slug": "the-ps3-xdr",
+    "name": "The XDR Memory",
+    "epithet": "the system pool · natural",
+    "emergence": "natural",
+    "moniker": "⟦The XDR Memory:PS3:60427f⟧"
+  },
+  {
+    "slug": "the-ps3-gddr3",
+    "name": "The GDDR3",
+    "epithet": "the graphics pool · natural",
+    "emergence": "natural",
+    "moniker": "⟦The GDDR3:PS3:97eab3⟧"
+  },
+  {
+    "slug": "the-ps3-bluray",
+    "name": "The Blu-ray Drive",
+    "epithet": "the kingmaker disc · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Blu-ray Drive:PS3:9822a8⟧"
+  },
+  {
+    "slug": "the-ps3-hdd",
+    "name": "The Hard Drive",
+    "epithet": "standard internal disk · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Hard Drive:PS3:ffe3df⟧"
+  }
+]

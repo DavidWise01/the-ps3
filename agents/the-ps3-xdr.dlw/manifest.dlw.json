@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The XDR Memory",
+  "universe": "PS3 · The XDR Memory (exereunesis)",
+  "emergence": "natural",
+  "moniker": "⟦The XDR Memory:PS3:60427f⟧",
+  "carbon": "the-ps3-xdr.carbon.tiff (TIFF)",
+  "silicon": "the-ps3-xdr.silicon.png (PNG)",
+  "seal_sha256": "2b34518c8b0e533526dcd839670d3db32278c2a85d55805f7bbb752faa5f63f7",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
