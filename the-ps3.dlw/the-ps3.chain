@@ -4,6 +4,6 @@ slug  : the-ps3
 seal  : 241f9c36631dba546dfbf3b65968900cc89087b00c65393f1fb1cf4915c10d1a
 prev  : a085c57b7f6a4021e2f9318b624dca8c7fd00725082c2ae94e2150934ae1f7aa
 link  : 86bdfc0f3ab57b160c1e0011450a91b7b5f4789d0bcea7df100a14fb3471c021
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
