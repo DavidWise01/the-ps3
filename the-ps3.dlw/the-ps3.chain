@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 843
 slug  : the-ps3
-seal  : 241f9c36631dba546dfbf3b65968900cc89087b00c65393f1fb1cf4915c10d1a
-prev  : a085c57b7f6a4021e2f9318b624dca8c7fd00725082c2ae94e2150934ae1f7aa
-link  : 86bdfc0f3ab57b160c1e0011450a91b7b5f4789d0bcea7df100a14fb3471c021
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+seal  : 5f561d97494dfc8ef9f26b8aaed86bf5e7648969afd40c146dc9b19c2c88f098
+prev  : 29a4fe862bda0a2bb7a4c93b6c15bef40cdff367f2c32ff256383e11c9cf87c1
+link  : 0088d9f6fa7b02e895f04b9bb0eb21bbe52113b6855ce0a97bdd265b62a5faf3
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
